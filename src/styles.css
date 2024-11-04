@@ -1,6 +1,3 @@
-
-
-
 :root {
   --white: #F8F8FB;
   --success: #388E3C;
@@ -11,7 +8,7 @@
 html, body { height: 100%; }
 body {
   margin: 0;
-  font-family: Roboto, "Helvetica Neue", sans-serif;
+  font-family: "Roboto", "Helvetica Neue", sans-serif;
   background-color:  #F8F8FB;
 }
 
