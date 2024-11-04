@@ -11,7 +11,7 @@ import { AuthService } from './services/auth.service';
 export class AppComponent {
   loggedIn: boolean;
   loginStatusSubscription: Subscription;
-  title = 'Frontend';
+  title = 'CeylonConstruct';
 
   constructor(private router: Router, private authService: AuthService) {
     this.authService.init();
