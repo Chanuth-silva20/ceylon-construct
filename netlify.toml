@@ -1,4 +1,6 @@
 [build]
   command = "ng build"
-  publish = "dist/Frontend"  # Update this to match your output directory
-  node_version = "16.20.2"        # Specify the Node.js version if needed
+  publish = "dist/Frontend"
+
+[functions]
+  directory = "netlify/functions"  # Update this line to point to your functions directory
